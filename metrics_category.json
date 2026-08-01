@@ -1,0 +1,37 @@
+{
+  "task": "Category Classification",
+  "best_model": "Logistic Regression",
+  "labels": [
+    "Account",
+    "Billing",
+    "General Query",
+    "Technical Issue"
+  ],
+  "all_models": {
+    "Logistic Regression": {
+      "accuracy": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0
+    },
+    "Linear SVM": {
+      "accuracy": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0
+    },
+    "Multinomial Naive Bayes": {
+      "accuracy": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0
+    },
+    "Random Forest": {
+      "accuracy": 1.0,
+      "precision_weighted": 1.0,
+      "recall_weighted": 1.0,
+      "f1_weighted": 1.0
+    }
+  },
+  "best_model_classification_report": "                 precision    recall  f1-score   support\n\n        Account       1.00      1.00      1.00       100\n        Billing       1.00      1.00      1.00       100\n  General Query       1.00      1.00      1.00       100\nTechnical Issue       1.00      1.00      1.00       100\n\n       accuracy                           1.00       400\n      macro avg       1.00      1.00      1.00       400\n   weighted avg       1.00      1.00      1.00       400\n"
+}
